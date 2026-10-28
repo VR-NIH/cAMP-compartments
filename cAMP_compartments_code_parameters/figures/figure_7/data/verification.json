@@ -1,0 +1,18 @@
+{
+  "all_gates_pass": true,
+  "gates": {
+    "independent_integral": true,
+    "contour_roots": true,
+    "volume_convergence": true,
+    "activation_regions_contract_over_tested_D": true,
+    "uniform_removal_contracts_low_response_region": true,
+    "stationary_buffer_contours_equal_removal": true,
+    "steady_buffer_net_reaction": true,
+    "distal_crossovers_below_low_response_threshold": true
+  },
+  "maximum_independent_relative_error": 3.3306690738754696e-16,
+  "maximum_contour_relative_residual": 7.685529990197892e-11,
+  "maximum_relative_volume_change_129_to_257": 1.0652054793780508e-09,
+  "maximum_buffer_net_reaction_nM_s": 1.2732925824820995e-11,
+  "buffer_profile_equality": "Analytical stationary identity: local equilibrium makes net buffer reaction zero, so the free-cAMP PDE and contour equal the uniform-removal solution."
+}

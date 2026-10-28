@@ -1,0 +1,17 @@
+{
+  "all_gates_pass": true,
+  "gates": {
+    "disk_integral": true,
+    "shape_collapse": true,
+    "half_depth": true,
+    "fixed_density": true,
+    "fixed_output": true,
+    "opposing_amplitude_trends": true
+  },
+  "quadrature_max_relative_error": 6.661338147750939e-16,
+  "scaled_shape_max_absolute_error": 2.220446049250313e-16,
+  "half_depth_max_relative_error": 1.2878587085651816e-14,
+  "fixed_density_100_over_10_C20": 4.7929703849593785,
+  "fixed_output_80_over_240_C20": 2.5456423372531876,
+  "protocol_note": "Fixed-output series revised to 100 ACs over 80/120/160/200/240 nm radii; all values recomputed from the exact axial formula."
+}

@@ -1,0 +1,16 @@
+{
+  "max_Figure6_baseline_relative_error": 1.2969403329066154e-11,
+  "all_gates_pass": true,
+  "gates": {
+    "Figure6_baseline": true,
+    "independent_integral": true,
+    "volume_convergence": true,
+    "contour_roots": true,
+    "steady_buffer_reaction": true
+  },
+  "max_independent_relative_error": 6.23945339839338e-14,
+  "max_relative_volume_change_129_to_257": 1.0659226834519586e-09,
+  "max_contour_relative_residual": 5.026867810897784e-11,
+  "max_buffer_net_reaction_nM_s": 4.547473508864641e-12,
+  "buffer_profile_equality": "Analytical stationary identity under fixed production and free-cAMP-only removal; PDE_buffer contours reuse the exact PDE solution."
+}

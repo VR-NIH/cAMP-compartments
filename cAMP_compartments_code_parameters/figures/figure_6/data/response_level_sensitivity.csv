@@ -1,0 +1,7 @@
+disk,Khalf_nM,fraction,threshold_nM,axial_depth_nm,reached_at_source
+compact,100,0.2,25.0,1052.8752024883277,True
+compact,100,0.5,100.0,247.2557988844728,True
+compact,100,0.8,400.0000000000001,,False
+wide,100,0.2,25.0,1040.1048010982402,True
+wide,100,0.5,100.0,196.1741933241237,True
+wide,100,0.8,400.0000000000001,,False

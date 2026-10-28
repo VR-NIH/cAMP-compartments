@@ -1,0 +1,33 @@
+{
+  "active_AC_count": 200,
+  "per_AC_rate_s_inverse": 50.0,
+  "total_output_molecules_s": 10000.0,
+  "source_radius_nm": 134.1640786499874,
+  "D_um2_s": [
+    50.0,
+    100.0,
+    300.0
+  ],
+  "removal_rate_s_inverse": 10.0,
+  "removal_lengths_um": {
+    "50": 2.23606797749979,
+    "100": 3.1622776601683795,
+    "300": 5.477225575051661
+  },
+  "buffer_total_nM": 10000.0,
+  "buffer_Kd_nM": 100.0,
+  "buffer_koff_s_inverse": 1.0,
+  "buffer_kon_nM_inverse_s_inverse": 0.01,
+  "response_law": "A(C)=C/(K_half+C)",
+  "Khalf_nM": 100.0,
+  "response_fractions": [
+    0.2
+  ],
+  "probe_depth_nm": 20.0,
+  "background_nM": 0.0,
+  "geometry": "Uniform disk on reflecting plane; unbounded 3D half-space",
+  "state": "steady",
+  "removal_substrate": "free cAMP",
+  "fine_contour_nodes": 257,
+  "coarse_contour_nodes": 129
+}

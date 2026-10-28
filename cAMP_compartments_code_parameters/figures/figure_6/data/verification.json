@@ -1,0 +1,15 @@
+{
+  "all_gates_pass": true,
+  "gates": {
+    "grid_vs_adaptive": true,
+    "independent_two_dimensional_integral": true,
+    "volume_convergence": true,
+    "axial_root": true,
+    "contour_residual": true
+  },
+  "maximum_grid_relative_error": 5.208056208516609e-12,
+  "maximum_independent_integral_relative_error": 5.839773109528323e-14,
+  "maximum_volume_relative_change_129_to_257": 1.0633587343988893e-09,
+  "maximum_axial_root_relative_error": 1.5543122344752192e-15,
+  "maximum_contour_relative_residual": 1.0276890449745224e-11
+}

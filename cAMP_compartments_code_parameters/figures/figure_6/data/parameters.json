@@ -1,0 +1,28 @@
+{
+  "active_AC_count": 200,
+  "per_AC_output_s": 50.0,
+  "total_output_s": 10000.0,
+  "D_um2_s": 100.0,
+  "source_radii_nm": {
+    "compact": 134.1640786499874,
+    "wide": 268.3281572999748
+  },
+  "half_activation_nM": [
+    50.0,
+    100.0,
+    150.0
+  ],
+  "fractional_response_contours": [
+    0.5,
+    0.2
+  ],
+  "response_law": "A(C)=C/(K_half+C)",
+  "probe_depth_nm": 20.0,
+  "background_nM": 0,
+  "removal_s_inverse": 0,
+  "geometry": "Uniform disk on reflecting plane; unbounded 3D half-space",
+  "grid_spacing_nm": 5,
+  "radial_quadrature_nodes": 256,
+  "contour_nodes": 257,
+  "coarse_contour_nodes": 129
+}

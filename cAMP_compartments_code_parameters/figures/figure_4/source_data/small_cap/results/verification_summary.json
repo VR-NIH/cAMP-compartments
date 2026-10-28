@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "values": {
+    "fine_mesh_max_relative_change": 0.004721313758319301,
+    "fine_reference_max_relative_error": 0.004723912679793774,
+    "series_max_relative_change_48000_to_96000": 4.2894318319497415e-08,
+    "source_max_relative_error": 2.220446049250313e-16,
+    "volume_max_relative_error": 2.220446049250313e-16,
+    "M1_mean_max_relative_error": 7.740030838476741e-12,
+    "M0_mean_max_absolute_molecules_um3": 2.1005027708800506e-12,
+    "steady_residual_max_relative_to_peak_source": 4.931185993450816e-11,
+    "disk_quadrature_max_relative_error": 4.440892098500626e-16
+  },
+  "thresholds": {
+    "fine_mesh_max_relative_change": 0.005,
+    "fine_reference_max_relative_error": 0.005,
+    "series_max_relative_change_48000_to_96000": 0.0001,
+    "source_max_relative_error": 1e-10,
+    "volume_max_relative_error": 1e-10,
+    "M1_mean_max_relative_error": 1e-07,
+    "M0_mean_max_absolute_molecules_um3": 1e-07,
+    "steady_residual_max_relative_to_peak_source": 1e-07,
+    "disk_quadrature_max_relative_error": 1e-10
+  },
+  "passed": {
+    "fine_mesh_max_relative_change": true,
+    "fine_reference_max_relative_error": true,
+    "series_max_relative_change_48000_to_96000": true,
+    "source_max_relative_error": true,
+    "volume_max_relative_error": true,
+    "M1_mean_max_relative_error": true,
+    "M0_mean_max_absolute_molecules_um3": true,
+    "steady_residual_max_relative_to_peak_source": true,
+    "disk_quadrature_max_relative_error": true
+  },
+  "runtime_s": 329.5565476890042,
+  "additional_refinement": "25 nm source: 270x540 to 320x640. Original acceptance thresholds retained.",
+  "scope": "Steady/pseudo-steady axial profiles; source radii 25,50,100 nm. No new transient validation or experimental fit."
+}

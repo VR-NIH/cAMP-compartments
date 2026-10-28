@@ -1,0 +1,40 @@
+{
+  "R_um": 10.0,
+  "D_um2_s": 100.0,
+  "source_radii_nm": [
+    25,
+    50,
+    100
+  ],
+  "analytical_Q_molecules_s": 500.0,
+  "archived_FV_Q_molecules_s": 10000,
+  "normalization_depth_nm": 2,
+  "Da_R": [
+    0,
+    1,
+    10
+  ],
+  "k_s_inverse": [
+    0,
+    1,
+    10
+  ],
+  "lambda_um_at_k1": 10,
+  "lambda_um_at_k10": 3.1622776601683795,
+  "finest_mesh_by_radius_nm": {
+    "25": [
+      320,
+      640
+    ],
+    "50": [
+      270,
+      540
+    ],
+    "100": [
+      270,
+      540
+    ]
+  },
+  "planar_far_background_nM": 0,
+  "buffer_uM": 0
+}

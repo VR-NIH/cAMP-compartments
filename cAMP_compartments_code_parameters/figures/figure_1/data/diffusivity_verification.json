@@ -1,0 +1,98 @@
+{
+  "configuration": {
+    "R_um": 10,
+    "a_um": 0.5,
+    "Q_molecules_s": 5000,
+    "D_um2_s": [
+      100.0,
+      300.0,
+      700.0
+    ],
+    "Nr": 180,
+    "Nt": 360,
+    "AC_count": 100,
+    "turnover_per_AC_s": 50,
+    "k_s": 0,
+    "buffer_total": 0
+  },
+  "metrics": [
+    {
+      "D_um2_s": 100.0,
+      "source_surface_excess_nM": 54.422804219550784,
+      "excess_at_0p5_um_nM": 22.756525947835904,
+      "excess_at_2_um_nM": 6.278067346513809,
+      "excess_at_4_um_nM": 2.5000175860353293,
+      "t_half_at_2_um_s": 0.03573432129876855,
+      "mean_at_30_s_nM": 59.463675166354655,
+      "total_at_30_s_nM": {
+        "0.5": 82.22020111450836,
+        "2": 65.741742513093,
+        "4": 61.96369275253438
+      },
+      "stationary_difference_3_vs_30_s_nM": 3.831210030114107e-06
+    },
+    {
+      "D_um2_s": 300.0,
+      "source_surface_excess_nM": 18.140934739830413,
+      "excess_at_0p5_um_nM": 7.585508649260196,
+      "excess_at_2_um_nM": 2.0926891154885903,
+      "excess_at_4_um_nM": 0.833339195332635,
+      "t_half_at_2_um_s": 0.011911440432773908
+    },
+    {
+      "D_um2_s": 700.0,
+      "source_surface_excess_nM": 7.774686317079056,
+      "excess_at_0p5_um_nM": 3.2509322782623102,
+      "excess_at_2_um_nM": 0.8968667637862368,
+      "excess_at_4_um_nM": 0.357145369431586,
+      "t_half_at_2_um_s": 0.005104903042840556
+    }
+  ],
+  "verification": [
+    {
+      "D_um2_s": 100.0,
+      "source_relative_error": 0.0,
+      "mean_max_relative_error": 5.416778137146139e-12,
+      "stationary_scaling_max_peak_relative_error": 6.527987173296426e-17,
+      "normalized_transient_collapse_max_absolute_error": 0.0,
+      "sphere_series_max_relative_error": 0.0006168195627827
+    },
+    {
+      "D_um2_s": 300.0,
+      "source_relative_error": 0.0,
+      "mean_max_relative_error": 4.331202063667661e-12,
+      "stationary_scaling_max_peak_relative_error": 1.0939600905010149e-12,
+      "normalized_transient_collapse_max_absolute_error": 5.435540906262304e-12,
+      "sphere_series_max_relative_error": 0.0006168195600277926
+    },
+    {
+      "D_um2_s": 700.0,
+      "source_relative_error": 0.0,
+      "mean_max_relative_error": 6.370903804508998e-12,
+      "stationary_scaling_max_peak_relative_error": 2.614295663225886e-13,
+      "normalized_transient_collapse_max_absolute_error": 2.7940982860741315e-12,
+      "sphere_series_max_relative_error": 0.0006168195627584971
+    }
+  ],
+  "gates": {
+    "source": true,
+    "mean": true,
+    "stationary_scaling": true,
+    "transient_collapse": true,
+    "analytical_sphere_reference": true
+  },
+  "all_gates_pass": true,
+  "scaling": "At fixed Q and geometry: deltaC_D(z,t)=(D0/D)*deltaC_D0(z,t*D/D0). Stationary profiles scale as 1/D.",
+  "notes": [
+    "All three D values solved independently; curves are not copies rescaled from D=100.",
+    "Normalized transient collapse at fixed z/R and a/R; time axis is Dt/R^2.",
+    "Mean-subtracted stationary excess exists; total concentration has no steady state.",
+    "Reference comparisons are independent spherical-cap series; planar disk is a local reference only."
+  ],
+  "environment": {
+    "python": "3.14.3",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1"
+  },
+  "elapsed_s": 19.370591640472412
+}

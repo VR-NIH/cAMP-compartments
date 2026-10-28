@@ -1,0 +1,30 @@
+{
+  "AC_count": 200,
+  "per_AC_rate_s": 50.0,
+  "Q_molecules_s": 10000.0,
+  "D_um2_s": 100.0,
+  "radii_nm": {
+    "compact": 134.1640786499874,
+    "wide": 268.3281572999748
+  },
+  "removal_s_inverse": 10.0,
+  "removal_length_um": 3.1622776601683795,
+  "buffer_total_nM": 10000.0,
+  "buffer_Kd_nM": 100.0,
+  "buffer_koff_s_inverse": 1.0,
+  "buffer_kon_nM_inverse_s_inverse": 0.01,
+  "response_law": "A(C)=C/(K_half+C)",
+  "Khalf_nM": [
+    50.0,
+    100.0,
+    150.0
+  ],
+  "response_fraction": 0.2,
+  "background_nM": 0,
+  "geometry": "Reflecting membrane and unbounded 3D half-space",
+  "state": "steady",
+  "removal_substrate": "free cAMP only",
+  "buffer": "reversible immobile finite-site buffer",
+  "fine_contour_nodes": 257,
+  "coarse_contour_nodes": 129
+}

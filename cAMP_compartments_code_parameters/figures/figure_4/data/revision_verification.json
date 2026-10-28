@@ -1,0 +1,33 @@
+{
+  "all_gates_pass": true,
+  "gates": {
+    "archived_validation": true,
+    "disk_quadrature": true,
+    "derived_removal_shape_agreement": true,
+    "current_50nm_rerun": true,
+    "current_50nm_series": true
+  },
+  "current_50nm_checks": [
+    {
+      "Da_R": 0,
+      "rerun_max_relative_difference": 1.1771139618588222e-11,
+      "series_max_relative_difference": 0.0024537541002003227
+    },
+    {
+      "Da_R": 1,
+      "rerun_max_relative_difference": 1.3344991778296844e-11,
+      "series_max_relative_difference": 0.0024619308031559317
+    },
+    {
+      "Da_R": 10,
+      "rerun_max_relative_difference": 4.161671007807399e-12,
+      "series_max_relative_difference": 0.002500343471592892
+    }
+  ],
+  "analytical_Q_molecules_s": 500.0,
+  "archived_FV_Q_molecules_s": 10000,
+  "archived_finest_reference_error": 0.004723912679793774,
+  "disk_quadrature_max_relative_error": 4.440892098500626e-16,
+  "derived_shape_max_discrepancy_percentage_points": 0.0059894229110790675,
+  "note": "Current 50-nm case rerun; 25/100-nm profiles and all mesh refinements retained from the archived verified calculation. Analytical source contributions and finite-cell excesses remain distinct."
+}

@@ -1,0 +1,83 @@
+{
+  "gates": {
+    "strongest_1s_rerun": true,
+    "saved_profile_match": true,
+    "steady_match": true,
+    "all_binding_equilibria": true,
+    "all_free_stationary_residuals": true,
+    "near_far_difference": true
+  },
+  "all_gates_pass": true,
+  "metrics": {
+    "near_free_1s_no_buffer_nM": 188.79549697057772,
+    "far_free_1s_no_buffer_nM": 14.142011069345049,
+    "near_free_1s_strong_nM": 173.2799597379452,
+    "far_free_1s_strong_nM": 3.7242302888747036,
+    "ratio_1s_no_buffer": 13.349975194109454,
+    "ratio_1s_strong": 46.527724199972255,
+    "difference_1s_no_buffer_nM": 174.65348590123267,
+    "difference_1s_strong_nM": 169.5557294490705,
+    "far_free_45s_no_buffer_nM": 0.02944374688624583,
+    "far_free_45s_strong_nM": 5.009197144918966
+  },
+  "strongest_1s_rerun_relative_difference": 0.0,
+  "profile_absolute_difference_nM": 0.0,
+  "steady_absolute_difference_nM": 0.0,
+  "binding_checks": [
+    {
+      "Kd_nM": 100.0,
+      "BT_uM": 1.0,
+      "binding_relative_residual": 6.777175926474294e-16,
+      "free_steady_relative_residual": 3.081041152825107e-13
+    },
+    {
+      "Kd_nM": 100.0,
+      "BT_uM": 3.0,
+      "binding_relative_residual": 5.647646605395245e-16,
+      "free_steady_relative_residual": 3.0810395346005427e-13
+    },
+    {
+      "Kd_nM": 100.0,
+      "BT_uM": 10.0,
+      "binding_relative_residual": 5.421740741179434e-16,
+      "free_steady_relative_residual": 3.081036298151414e-13
+    },
+    {
+      "Kd_nM": 300.0,
+      "BT_uM": 1.0,
+      "binding_relative_residual": 4.213717785635099e-16,
+      "free_steady_relative_residual": 3.081040343712825e-13
+    },
+    {
+      "Kd_nM": 300.0,
+      "BT_uM": 3.0,
+      "binding_relative_residual": 3.745526920564532e-16,
+      "free_steady_relative_residual": 3.081041152825107e-13
+    },
+    {
+      "Kd_nM": 300.0,
+      "BT_uM": 10.0,
+      "binding_relative_residual": 3.370974228508079e-16,
+      "free_steady_relative_residual": 3.081036298151414e-13
+    },
+    {
+      "Kd_nM": 1000.0,
+      "BT_uM": 1.0,
+      "binding_relative_residual": 3.355562210620145e-16,
+      "free_steady_relative_residual": 3.081040667357738e-13
+    },
+    {
+      "Kd_nM": 1000.0,
+      "BT_uM": 3.0,
+      "binding_relative_residual": 3.3555622106201446e-16,
+      "free_steady_relative_residual": 3.081040343712825e-13
+    },
+    {
+      "Kd_nM": 1000.0,
+      "BT_uM": 10.0,
+      "binding_relative_residual": 2.6844497684961157e-16,
+      "free_steady_relative_residual": 3.0810395346005427e-13
+    }
+  ],
+  "note": "Current check reruns strongest condition to 1 s and verifies the shared stationary equations for all nine buffers. Full sweep, mesh and step-size comparisons are archived data, not newly rerun."
+}
